@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""
+Simple test script for Spencer Goldstein's webpage
+"""
+
+def greet(name):
+    """Return a personalized greeting"""
+    return f"Hello, {name}! Welcome to my webpage."
+
+def calculate_fibonacci(n):
+    """Calculate the first n numbers in the Fibonacci sequence"""
+    if n <= 0:
+        return []
+    elif n == 1:
+        return [0]
+    
+    fib = [0, 1]
+    for i in range(2, n):
+        fib.append(fib[i-1] + fib[i-2])
+    return fib
+
+def main():
+    print("=" * 50)
+    print("Spencer Goldstein's Test Script")
+    print("=" * 50)
+    
+    # Greeting
+    print("\n" + greet("Spencer"))
+    
+    # Fibonacci example
+    print("\nFirst 10 Fibonacci numbers:")
+    fib_numbers = calculate_fibonacci(10)
+    print(fib_numbers)
+    
+    # Simple calculation
+    print("\nQuick math:")
+    print(f"2 + 2 = {2 + 2}")
+    print(f"10 * 5 = {10 * 5}")
+    
+    print("\nScript completed successfully!")
+
+if __name__ == "__main__":
+    main()
